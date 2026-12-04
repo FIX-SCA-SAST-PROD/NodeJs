@@ -14,14 +14,14 @@ This is a simple Express server that provides a basic CRUD (Create, Read, Update
 
 ### Endpoints
 
-- `GET /`: Returns a simple greeting message.
+- `GET /`: Returns a simple greeting message for user.
 - `GET /posts`: Returns all the posts in the database.
 - `GET /search`: This is an example of a vulnerable endpoint that could be susceptible to SQL injection. It's not actually connected to a database, but shows how not to construct a SQL query.
 - `GET /posts/search`: This endpoint accepts a query parameter `keyword` and returns all posts whose title includes the keyword. This is a safer way to implement search functionality.
 - `POST /posts`: Adds a new post to the database. The new post should be provided in the request body.
 - `PUT /posts/:id`: Updates the post with the given id. The updated post should be provided in the request body.
 - `DELETE /posts/:id`: Deletes the post with the given id.
-
+- 
 ## Usage
 
 1. Clone the repository.
