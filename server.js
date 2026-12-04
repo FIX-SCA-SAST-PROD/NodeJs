@@ -18,7 +18,6 @@ app.listen(port, () => {
 
 
 
-
 app.get('/search', (req, res) => {
   const query = req.query.keyword;
   const results = db.posts.filter(post => post.title.includes(query));
